@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "autoshieldbreaker",
+  "version": "${version}",
+  "name": "Auto Shield Breaker",
+  "description": "Автоматически переключает на топор при атаке цели со щитом.",
+  "authors": ["Author"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.autoshieldbreaker.AutoShieldBreakerClient"
+    ],
+    "modmenu": [
+      "com.example.autoshieldbreaker.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "autoshieldbreaker.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
